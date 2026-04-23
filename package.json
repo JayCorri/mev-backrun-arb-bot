@@ -1,0 +1,21 @@
+{
+  "name": "mev-backrun-arb-bot",
+  "private": true,
+  "version": "0.0.0",
+  "description": "MEV backrun arbitrage system (V1)",
+  "packageManager": "pnpm@9.0.0",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "dev": "turbo run dev",
+    "build": "turbo run build",
+    "test": "turbo run test",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0",
+    "typescript": "^5.4.0"
+  }
+}

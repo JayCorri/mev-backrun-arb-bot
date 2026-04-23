@@ -1,0 +1,20 @@
+{
+  "name": "@mev/bot-ts",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "tsx src/main.ts",
+    "build": "echo \"build not implemented\"",
+    "test": "echo \"test not implemented\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^22.15.18",
+    "tsx": "^4.19.2",
+    "typescript": "^5.4.0",
+    "dotenv": "^16.4.5",
+    "ethers": "^6.15.0"
+  }
+}

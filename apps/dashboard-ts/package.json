@@ -1,0 +1,16 @@
+{
+  "name": "@mev/dashboard-ts",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "echo \"dev not implemented\"",
+    "build": "echo \"build not implemented\"",
+    "test": "echo \"test not implemented\"",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.4.0"
+  }
+}
